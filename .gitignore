@@ -1,0 +1,6 @@
+node_modules/
+
+# SQLite database files (generated at runtime)
+db/*.db
+db/*.db-shm
+db/*.db-wal
